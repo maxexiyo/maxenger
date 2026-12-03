@@ -2,7 +2,7 @@
 
 Chat web independiente con amigos, fiestas (servidores), llamadas, bots y mucha personalización. Hecho por una sola persona, por diversion y gusto. 
 
-> Proyecto personal en desarrollo. Puede cambiar, tener errores o cortes si lo pruebas no esperes a que sea perfecto :v.
+> Proyecto personal en desarrollo. Puede cambiar, tener errores o cortes si lo pruebas no esperes a que sea perfecto o funcione completamente bien :v.
 
 ---
 
